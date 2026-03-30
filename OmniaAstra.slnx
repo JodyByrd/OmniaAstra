@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Console/">
+    <Project Path="../../Games_Projects/OmniaAstra/OmniaAstra.CLI/OmniaAstra.CLI.csproj" Id="1f09d7c9-1423-46f7-9456-6b02a0555fb8" />
+    <Project Path="../../Games_Projects/OmniaAstra/OmniaAstra.Console/OmniaAstra.Console.csproj" />
+  </Folder>
+  <Folder Name="/Documentation/">
+    <Project Path="../../Games_Projects/OmniaAstra/OmniaAstra.Docs/OmniaAstra.Docs.csproj" Id="309caad5-9475-47ac-9c63-01e5340febd1" />
+  </Folder>
+  <Folder Name="/SDK/">
+    <Project Path="../../Games_Projects/OmniaAstra/OmniaAstra.SDK/OmniaAstra.SDK.csproj" Id="788669ea-9e46-4908-8b5e-cfad39201541" />
+  </Folder>
+</Solution>
